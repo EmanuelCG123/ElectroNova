@@ -1,0 +1,2 @@
+# ElectroNova
+Proyecto de programacion 
